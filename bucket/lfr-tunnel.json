@@ -1,12 +1,12 @@
 {
-  "version": "1.52.21",
+  "version": "1.52.22",
   "description": "Secure HTTPS tunnel client for Liferay Sales Engineering team",
   "homepage": "https://github.com/peterrichards-lr/lfr-tunnel",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.21/lfr-tunnel-windows-amd64.exe#/lfr-tunnel.exe",
-      "hash": "0cd545c1ff96e5c5116fb663091c778faafb274962da06fa8de2dc36550158b4"
+      "url": "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.22/lfr-tunnel-windows-amd64.exe#/lfr-tunnel.exe",
+      "hash": "f70fe5ba41305f85dc0001013c6406c04d5f85fa098b8c5d2f90e24bf6b26a13"
     }
   },
   "bin": [
